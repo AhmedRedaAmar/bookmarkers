@@ -1,0 +1,35 @@
+body {
+  font-family: PT Sans Caption, sans-serif;
+  font-weight: 400;
+  size: 16px;
+  line-height: 24px;
+  color: #212529;
+  background-color: #f7ecde;
+}
+.form {
+  border-top: 3px dotted;
+  border-bottom: 3px dotted;
+  margin-bottom: 25px;
+}
+.button {
+  text-align: center;
+}
+::selection {
+  background-color: #fec260;
+  color: #352e28;
+}
+
+h2 {
+  font-family: Pacifico, cursive;
+  font-weight: 500;
+  size: 50px;
+  line-height: 60px;
+  color: #352e28;
+}
+h3 {
+  font-family: Righteous, cursive;
+  font-weight: 500;
+  size: 25px;
+  line-height: 30px;
+  color: #212529;
+}

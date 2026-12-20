@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmarke</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <h2 class="text-center m-5">Bookmarker</h2>
+    <div class="container">
+      <div class="row">
+        <div class="form">
+          <h3 class="text-center mt-4">Bookmark your favorite sites</h3>
+          <label>Site Name </label>
+          <input
+            type="text"
+            id="siteName"
+            placeholder="Bookmark Name"
+            class="form-control mt-2"
+          />
+          <div class="alert alert-danger d-none" id="alertName">
+            <p>Name must start capital letter min 3 max6</p>
+          </div>
+          <br />
+          <br />
+          <label>Site URL </label>
+          <input
+            type="text"
+            id="siteURL"
+            placeholder="Website URL"
+            class="form-control mt-2"
+          />
+          <div class="button">
+            <button class="btn btn-warning mt-3 mb-5 ps-5 pe-5" id="submitBtn">
+              Submit
+            </button>
+          </div>
+        </div>
+        <table id="bookmarkTable" class="rounded-3 bg-white">
+          <thead class="bg-white">
+            <tr>
+              <th class="p-3">index</th>
+              <th class="p-3">Website Name</th>
+              <th class="p-3">Visit</th>
+              <th class="p-3  ">Delete  </th>
+            </tr>
+          </thead>
+          <tbody class="bg-white table-group-divider"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
